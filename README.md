@@ -2,7 +2,7 @@
 <h3 align="center">A passionate frontend developer from Australia</h3>
 
 - 🔭 I’m currently working on 
-  - [www.shantyclub.com](https://www.canberrashantyclub.comm) - a Sea Shanty singing club directory for Australia and New Zealand. Built with Astro
+  - [www.shantyclub.com](https://www.shantyclub.com/) - a Sea Shanty singing club directory for Australia and New Zealand. Built with Astro
   - [pickersandfiddlers.netlify.app](https://canberrapickersandfiddlers.netlify.app/) - a digital tune book for the Canberra Pickers & Fiddlers Old Time music session group
 
   
